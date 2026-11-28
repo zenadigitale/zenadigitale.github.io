@@ -1,0 +1,21 @@
+# Zena Digitale
+
+> Zena Digitale è un servizio di Genova (Liguria, Italia) per bar, ristoranti e negozi: carte NFC per le recensioni Google, siti internet, menu digitali con QR code o NFC, menu stampati, biglietti da visita NFC e social marketing.
+
+- Città: Genova (tutta la città)
+- Instagram: https://www.instagram.com/zenadigitale/
+- Email: zenadigitale@gmail.com
+- Sito: https://zenadigitale.github.io/
+
+## Carta NFC per recensioni Google
+- Il cliente avvicina il telefono alla carta e si apre la pagina Google del locale per lasciare la recensione.
+- Funziona con iPhone e Android, senza app, senza batteria, senza abbonamento.
+- Disponibile bianca o nera.
+- Prezzo 25€, offerta Black Friday a 15€ fino al 5 dicembre 2026.
+
+## Altri servizi
+- Siti internet per locali e negozi
+- Menu digitali (QR code o NFC)
+- Menu classici stampati su misura
+- Biglietti da visita cartacei e NFC
+- Social media marketing per locali
